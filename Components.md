@@ -3,12 +3,36 @@ Put these on a named prefab to automatically import from a `Type`d object from T
 All importable components must inherit from `PURR.Component`, which provides gameobject-wide pause
 functionality, and declares `OnTileImport` and `OnObjectImport` callbacks.
 
+# Core Components
+
+## ControllerInputModule
+Standard input module with mouse events disabled.
+
+## EventListener
+Runs delegates when a specific event is invoked.
+
+## Logger
+Provides delegatable methods for logging to Unity's console.
+
+## PURR.Component
+Base class that PURR-based importable components must inherit from.
+
+# PURR Components
+
 ## DigitalMoveHandler
 Runs delegates while receiving directional input.
 
+## Disturbee
+[`Disturbee`]: #Disturbee
+Runs delegates when disturbed by a [`Disturber`].
+
+## Disturber
+[`Disturber`]: #Disturber
+Notifies a [`Disturbee`] to call its delegates when disturbing its child collider.
+
 ## GridBumpee
 [`GridBumpee`]: #GridBumpee
-Runs delegates when bumped into.
+Runs delegates when bumped into by a [`GridBumper`].
 
 ## GridBumper
 [`GridBumper`]: #GridBumper
@@ -21,6 +45,15 @@ Allows a [`GridMover`] to collide with things.
 ## GridMover
 [`GridMover`]: #GridMover
 Moves one unit length in one of the four cardinal directions.
+
+## Importee
+Runs delegates when importing.
+
+## PhysicsJumper
+Moves by adding impulse to an attached rigidbody.
+
+## PhysicsMover
+Moves by adding force to an attached rigidbody.
 
 ## PhysicsOverlapper
 Supplies an `OverlapBox` method for checking collisions, with optional offset.
