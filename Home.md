@@ -6,6 +6,6 @@ Toolkit enabling approachable workflow for making games with little to no code:
 2. Compose [Components] on prefabs in [Unity].
 3. Yep.
 
-[Components]: ../Components
+[Components]: Components
 [Tiled]: https://www.mapeditor.org/
 [Unity]: https://unity3d.com/
