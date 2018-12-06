@@ -7,7 +7,7 @@ functionality, and declares `OnTileImport` and `OnObjectImport` callbacks.
 Runs delegates while receiving directional input.
 
 ## GridCollider
-Allows `GridMover` to collide with things.
+Allows [`GridMover`](#GridMover) to collide with things.
 
 ## GridMover
 Moves one unit length in one of the four cardinal directions.
