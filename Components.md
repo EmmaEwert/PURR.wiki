@@ -15,6 +15,13 @@ Moves one unit length in one of the four cardinal directions.
 ## PhysicsOverlapper
 Supplies an `OverlapBox` method for checking collisions, with optional offset.
 
+Used in [`GridBumper`](#GridBumper) and [`GridCollider`](#GridCollider), among others.
+```csharp
+GetComponent<PhysicsOverlapper>()?
+.OverlapBox<Disturber>(direction)?
+.Disturb();
+```
+
 ## Selectee
 Sets this `GameObject` as the first selected in the EventSystem, if any.
 
