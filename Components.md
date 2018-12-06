@@ -1,8 +1,3 @@
-Put these on a named prefab to automatically import from a `Type`d object from Tiled.
-
-All importable components must inherit from `PURR.Component`, which provides gameobject-wide pause
-functionality, and declares `OnTileImport` and `OnObjectImport` callbacks.
-
 # Core
 
 Components with general uses.
@@ -22,6 +17,11 @@ Base class that PURR-based importable components must inherit from.
 # PURR
 
 Components with specific uses.
+
+Put these on a named prefab to automatically import from a `Type`d object from Tiled.
+
+All custom importable components must inherit from `PURR.Component`, which provides gameobject-wide pause
+functionality, and declares virtual `OnTileImport` and `OnObjectImport` callbacks.
 
 ## DigitalMoveHandler
 Runs delegates while receiving directional input.
