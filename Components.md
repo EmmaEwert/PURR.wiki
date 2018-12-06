@@ -6,6 +6,9 @@ functionality, and declares `OnTileImport` and `OnObjectImport` callbacks.
 ## DigitalMoveHandler
 Runs delegates while receiving directional input.
 
+## GridBumper
+Notifies a [`GridBumpee`] to call its delegates when bumping into its child collider.
+
 ## GridCollider
 Allows [`GridMover`](#GridMover) to collide with things.
 
