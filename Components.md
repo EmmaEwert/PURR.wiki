@@ -39,3 +39,6 @@ Flags a tile type as a grid collider.
 
 ## TileObject
 Flags a tile type as an object to be instantiated.
+
+
+[`GridBumpee`]: #GridBumpee
