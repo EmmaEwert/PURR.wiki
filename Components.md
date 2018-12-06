@@ -16,7 +16,7 @@ Notifies a [`GridBumpee`] to call its delegates when bumping into its child coll
 ## GridCollider
 Allows [`GridMover`] to collide with things.
 
-## GridMover
+## GridMover [`GridMover`]: #GridMover
 Moves one unit length in one of the four cardinal directions.
 
 ## PhysicsOverlapper
@@ -44,5 +44,3 @@ Flags a tile type as a grid collider.
 ## TileObject
 Flags a tile type as an object to be instantiated.
 
-
-[`GridMover`]: #GridMover
