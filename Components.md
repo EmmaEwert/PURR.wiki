@@ -3,7 +3,7 @@ Put these on a named prefab to automatically import from a `Type`d object from T
 All importable components must inherit from `PURR.Component`, which provides gameobject-wide pause
 functionality, and declares `OnTileImport` and `OnObjectImport` callbacks.
 
-# Core Components
+# Core
 
 ## ControllerInputModule
 Standard input module with mouse events disabled.
@@ -17,7 +17,7 @@ Provides delegatable methods for logging to Unity's console.
 ## PURR.Component
 Base class that PURR-based importable components must inherit from.
 
-# PURR Components
+# PURR
 
 ## DigitalMoveHandler
 Runs delegates while receiving directional input.
