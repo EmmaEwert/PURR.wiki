@@ -5,6 +5,8 @@ functionality, and declares `OnTileImport` and `OnObjectImport` callbacks.
 
 # Core
 
+Components with general uses.
+
 ## ControllerInputModule
 Standard input module with mouse events disabled.
 
@@ -18,6 +20,8 @@ Provides delegatable methods for logging to Unity's console.
 Base class that PURR-based importable components must inherit from.
 
 # PURR
+
+Components with specific uses.
 
 ## DigitalMoveHandler
 Runs delegates while receiving directional input.
