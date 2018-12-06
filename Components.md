@@ -12,7 +12,7 @@ Runs delegates when a specific event is invoked.
 Provides delegatable methods for logging to Unity's console.
 
 ## PURR.Component
-Base class that PURR-based importable components must inherit from.
+Base class which PURR-based importable components must inherit from.
 
 # PURR
 
