@@ -11,18 +11,21 @@ Runs delegates while receiving directional input.
 Runs delegates when bumped into.
 
 ## GridBumper
+[`GridBumper`]: #GridBumper
 Notifies a [`GridBumpee`] to call its delegates when bumping into its child collider.
 
 ## GridCollider
-Allows [`GridMover`] to collide with things.
+[`GridCollider`]: #GridCollider
+Allows a [`GridMover`] to collide with things.
 
-## GridMover [`GridMover`]: #GridMover
+## GridMover
+[`GridMover`]: #GridMover
 Moves one unit length in one of the four cardinal directions.
 
 ## PhysicsOverlapper
 Supplies an `OverlapBox` method for checking collisions, with optional offset.
 
-Used by [`GridBumper`](#GridBumper) and [`GridCollider`](#GridCollider), among others.
+Used by [`GridBumper`] and [`GridCollider`], among others.
 ```csharp
 GetComponent<PhysicsOverlapper>()?
 .OverlapBox<Disturber>(direction)?
@@ -43,4 +46,3 @@ Flags a tile type as a grid collider.
 
 ## TileObject
 Flags a tile type as an object to be instantiated.
-
