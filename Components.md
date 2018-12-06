@@ -6,11 +6,15 @@ functionality, and declares `OnTileImport` and `OnObjectImport` callbacks.
 ## DigitalMoveHandler
 Runs delegates while receiving directional input.
 
+## GridBumpee
+[`GridBumpee`]: #GridBumpee
+Runs delegates when bumped into.
+
 ## GridBumper
 Notifies a [`GridBumpee`] to call its delegates when bumping into its child collider.
 
 ## GridCollider
-Allows [`GridMover`](#GridMover) to collide with things.
+Allows [`GridMover`] to collide with things.
 
 ## GridMover
 Moves one unit length in one of the four cardinal directions.
@@ -41,4 +45,4 @@ Flags a tile type as a grid collider.
 Flags a tile type as an object to be instantiated.
 
 
-[`GridBumpee`]: #GridBumpee
+[`GridMover`]: #GridMover
