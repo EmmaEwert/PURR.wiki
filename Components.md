@@ -3,29 +3,29 @@ Put these on a named prefab to automatically import from a `Type`d object from T
 All importable components must inherit from `PURR.Component`, which provides gameobject-wide pause
 functionality, and declares `OnTileImport` and `OnObjectImport` callbacks.
 
-# DigitalMoveHandler
+## DigitalMoveHandler
 Runs delegates while receiving directional input.
 
-# GridCollider
+## GridCollider
 Allows `GridMover` to collide with things.
 
-# GridMover
+## GridMover
 Moves one unit length in one of the four cardinal directions.
 
-# PhysicsOverlapper
+## PhysicsOverlapper
 Supplies an `OverlapBox` method for checking collisions, with optional offset.
 
-# Selectee
+## Selectee
 Sets this `GameObject` as the first selected in the EventSystem, if any.
 
-# Spriter
+## Spriter
 Assigns sprite on import.
 
-# SubmitHandler
+## SubmitHandler
 Runs delegates when submit is pressed.
 
-# TileCollider
+## TileCollider
 Flags a tile type as a grid collider.
 
-# TileObject
+## TileObject
 Flags a tile type as an object to be instantiated.
