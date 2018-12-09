@@ -60,10 +60,6 @@ Moves one unit length in one of the four cardinal directions.
 ## Importee
 Runs delegates when importing.
 
-## Presettable
-[`Presettable`]: #Presettable
-Loads preset properties from a `Preset` asset identified by property name.
-
 ## PhysicsJumper
 Moves by adding impulse to an attached rigidbody.
 
@@ -79,6 +75,10 @@ GetComponent<PhysicsOverlapper>()?
 .OverlapBox<Disturber>(direction)?
 .Disturb();
 ```
+
+## Presettable
+[`Presettable`]: #Presettable
+Loads preset properties from a `Preset` asset identified by property name.
 
 ## Selectee
 Sets this `GameObject` as the first selected in the EventSystem, if any.
