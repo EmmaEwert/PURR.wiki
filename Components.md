@@ -34,6 +34,10 @@ Runs delegates when disturbed by a [`Disturber`].
 [`Disturber`]: #Disturber
 Notifies a [`Disturbee`] to call its delegates when disturbing its child collider.
 
+## FreeMover
+[`FreeMover`]: #FreeMover
+Moves in the direction given by an input vector.
+
 ## GridBumpee
 [`GridBumpee`]: #GridBumpee
 Runs delegates when bumped into by a [`GridBumper`].
@@ -52,6 +56,10 @@ Moves one unit length in one of the four cardinal directions.
 
 ## Importee
 Runs delegates when importing.
+
+## Presettable
+[`Presettable`]: #Presettable
+Loads preset properties from a `Preset` asset identified by property name.
 
 ## PhysicsJumper
 Moves by adding impulse to an attached rigidbody.
