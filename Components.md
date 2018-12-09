@@ -11,6 +11,9 @@ Runs delegates when a specific event is invoked.
 ## Logger
 Provides delegatable methods for logging to Unity's console.
 
+## PlayerEventSystem
+Standard EventSystem which automatically assigns a `GameObject` tagged "Player" on as the first selected object.
+
 ## PURR.Component
 Base class which PURR-based importable components must inherit from.
 
